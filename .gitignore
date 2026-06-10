@@ -1,0 +1,12 @@
+# WiFi credentials — never commit
+arduino_secrets.h
+
+# Arduino IDE managed — board definitions and tool downloads (large, not your code)
+hardware/
+libraries/
+
+# Claude Code
+.claude/
+
+# macOS
+.DS_Store
